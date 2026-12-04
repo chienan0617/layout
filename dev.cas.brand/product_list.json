@@ -1,256 +1,250 @@
 [
-  {
-    "name": "Infinite Mix 無限合成",
-    "desc": "在無限可能的組合中探索",
-    "url": "https://chienan0617.github.io/infinite_mix_web/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/infinite_mix.webp"
-  },
-  {
-    "name": "Snap",
-    "desc": "極致流暢的照片編輯工作台，具備超強大精準 AI 去背與修圖調色功能",
-    "url": "https://cas617.github.io/snap/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/snap.webp",
-    "tag": "夯爆了!",
-    "tagColor": "#F97316"
-  },
-  {
-    "name": "Pocket Golf",
-    "desc": "輕巧掌上高爾夫推桿與關卡挑戰",
-    "url": "https://cas617.github.io/golf/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/golf.webp"
-  },
-  {
-    "name": "Block Bloom",
-    "desc": "沉浸式幾何方塊消除與益智挑戰",
-    "url": "https://cas617.github.io/block/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Backrooms",
-    "desc": "第一人稱連續空間探索遊戲，程序化無限延伸建築與走廊",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Kuro",
-    "desc": "Local-First 黑白極簡個人記帳應用程式",
-    "url": "https://cas617.github.io/kuro/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/kuro.svg"
-  },
-  {
-    "name": "Voc",
-    "desc": "死神單字工作台，高效詞彙記憶與測驗工具",
-    "url": "https://cas617.github.io/voc/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Drink",
-    "desc": "拾茶所 SHI CHA SUO，3D 第一人稱台灣手搖飲料店模擬器",
-    "url": "https://cas617.github.io/tea/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Mountain Road",
-    "desc": "雲嶺 3275 — 台灣三千公尺高山公路 3D 駕駛模擬",
-    "url": "https://cas617.github.io/mountain/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Notezen",
-    "desc": "高效智慧學習與筆記管理，建構個人化知識體系",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/notezen.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Retention",
-    "desc": "溫柔珍藏毛孩相伴點滴，專屬的寵物紀念與追思空間",
-    "url": "https://cas617.github.io/retention/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "MRT Wheel 捷運轉盤",
-    "desc": "互動式捷運路網決策工具",
-    "url": "https://chienan0617.github.io/wheel",
-    "logo": "https://chienan0617.github.io/layout/common/logos/wheel.webp",
-    "tag": null
-  },
-  {
-    "name": "Mountain Road",
-    "desc": "擬真山路駕駛體驗與地形探索模擬",
-    "url": "https://cas617.github.io/mountain/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Boba Shop Sim",
-    "desc": "珍珠奶茶店營運管理與飲品調製模擬",
-    "url": "https://cas617.github.io/tea/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "MRT Network Tycoon",
-    "desc": "捷運路網營運與交通規劃模擬",
-    "url": "https://cas617.github.io/metro/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
-  },
-  {
-    "name": "Ledgify",
-    "desc": "精準智慧記帳與財務追蹤，輕鬆掌管日常收支",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/ledgify.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Infinite",
-    "desc": "無限可能的探索與互動體驗",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/infinite.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Game Hub",
-    "desc": "多功能遊戲入口中心，集中管理各類互動體驗",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/game_hub.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Element Mix",
-    "desc": "元素融合與組合探索中心，打造多樣化互動內容",
-    "url": "https://chienan0617.github.io/element_mix_web/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/element_mix.webp"
-  },
-  {
-    "name": "Infinite Music",
-    "desc": "無限循環的音樂體驗與創作探索",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/infinite_music.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Quick Lingual 快速翻譯",
-    "desc": "極速翻譯體驗，流暢連結全球語言脈絡",
-    "url": "https://chienan0617.github.io/quick_lingual_web/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/quick_lingual.webp"
-  },
-  {
-    "name": "Trace 日記追蹤",
-    "desc": "捕捉時光流轉，細膩描繪每一刻的生活脈絡",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/trace.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "計算機",
-    "desc": "一個簡易的計算機",
-    "url": "https://chienan0617.github.io/calculator_web",
-    "logo": "https://chienan0617.github.io/layout/common/logos/calculator.webp",
-    "tagColor": "#DE122D"
-  },
-  {
-    "name": "Minesweeper 踩地雷",
-    "desc": "極簡邏輯益智遊戲，挑戰數位推理極限",
-    "url": "https://chienan0617.github.io/minesweeper_web/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/minesweeper.webp"
-  },
-  {
-    "name": "AI 單字搜尋",
-    "desc": "智能語意學習，高效掌握核心詞彙",
-    "url": "https://cas617.github.io/v/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/v.webp",
-    "tag": null
-  },
-  {
-    "name": "Weather",
-    "desc": "即時氣象觀測，掌握全球天氣動態",
-    "url": "https://cas617.github.io/w/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/w.webp",
-    "tag": "經典版",
-    "tagColor": "#94a3b8"
-  },
-  {
-    "name": "Easy Weather",
-    "desc": "純淨氣象體驗，直覺化的天氣預報",
-    "url": "https://chienan0617.github.io/easy_weather",
-    "logo": "https://chienan0617.github.io/layout/common/logos/w2.webp"
-  },
-  {
-    "name": "Fast Note",
-    "desc": "靈感瞬時紀錄，極致輕快的筆記體驗",
-    "logo": "https://chienan0617.github.io/layout/common/logos/fastnote.webp",
-    "url": null,
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Formify",
-    "desc": "智慧型表單建構器，簡化數據收集流程",
-    "url": "https://chienan0617.github.io/formify_web",
-    "logo": "https://chienan0617.github.io/layout/common/logos/formify.webp"
-  },
-  {
-    "name": "AI Lab",
-    "desc": "跨領域 AI 服務整合中心，探索智能邊界",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/ai_lab.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Daily Spend",
-    "desc": "直覺化收支管理，精準掌控每日財務流向",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/daily_spend.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Daily Keep",
-    "desc": "極簡生活便條，隨手封存重要資訊",
-    "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/daily_keep.webp",
-    "tag": "未公開",
-    "tagColor": "#64748B"
-  },
-  {
-    "name": "Todo Note 待辦筆記",
-    "desc": "深度任務管理，重塑你的生產力工作流",
-    "url": "https://cas617.github.io/n/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/n.webp",
-    "tag": null
-  },
-  {
-    "name": "Todo List 待辦清單",
-    "desc": "輕量化日程管理，保持生活條理分明",
-    "url": "https://cas617.github.io/t/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/t.webp",
-    "tag": null
-  },
-  {
-    "name": "Block 方塊消消",
-    "desc": "極簡幾何美學，沉浸式的消去益智挑戰",
-    "url": "https://cas617.github.io/b/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/b.webp",
-    "tag": null
-  },
-  {
-    "name": "Sugar 阿堂瑞萬哥",
-    "desc": "專屬互動娛樂，探索有趣的個人化體驗",
-    "url": "https://cas617.github.io/sugar/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/s.webp",
-    "tag": null
-  },
-  {
-    "name": "Chat AI 智慧對話",
-    "desc": "搭載先進語言模型，你的全天候智能夥伴",
-    "url": "https://cas617.github.io/chat/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/chat.webp",
-    "tag": null
-  }
+    {
+        "name":  "Infinite Mix 無限合成",
+        "desc":  "在無限可能的組合中探索",
+        "url":  "https://chienan0617.github.io/infinite_mix_web/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/infinite_mix.webp"
+    },
+    {
+        "name":  "Snap",
+        "desc":  "極致流暢的照片編輯工作台，具備超強大精準 AI 去背與修圖調色功能",
+        "url":  "https://cas617.github.io/snap/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/snap.webp",
+        "tag":  "夯爆了!",
+        "tagColor":  "#F97316"
+    },
+    {
+        "name":  "Pocket Golf",
+        "desc":  "輕巧掌上高爾夫推桿與關卡挑戰",
+        "url":  "https://cas617.github.io/golf/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/golf.webp"
+    },
+    {
+        "name":  "Mountain Road",
+        "desc":  "雲嶺 3275 — 台灣三千公尺高山公路 3D 駕駛模擬",
+        "url":  "https://cas617.github.io/mountain/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/mountain.webp"
+    },
+    {
+        "name":  "Block Bloom",
+        "desc":  "沉浸式幾何方塊消除與益智挑戰",
+        "url":  "https://cas617.github.io/block/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "Backrooms",
+        "desc":  "第一人稱連續空間探索遊戲，程序化無限延伸建築與走廊",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "Kuro",
+        "desc":  "Local-First 黑白極簡個人記帳應用程式",
+        "url":  "https://cas617.github.io/kuro/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/kuro.svg"
+    },
+    {
+        "name":  "Voc",
+        "desc":  "死神單字工作台，高效詞彙記憶與測驗工具",
+        "url":  "https://cas617.github.io/voc/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "Drink",
+        "desc":  "拾茶所 SHI CHA SUO，3D 第一人稱台灣手搖飲料店模擬器",
+        "url":  "https://cas617.github.io/tea/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "Notezen",
+        "desc":  "高效智慧學習與筆記管理，建構個人化知識體系",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/notezen.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Retention",
+        "desc":  "溫柔珍藏毛孩相伴點滴，專屬的寵物紀念與追思空間",
+        "url":  "https://cas617.github.io/retention/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "MRT Wheel 捷運轉盤",
+        "desc":  "互動式捷運路網決策工具",
+        "url":  "https://chienan0617.github.io/wheel",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/wheel.webp",
+        "tag":  null
+    },
+    {
+        "name":  "Boba Shop Sim",
+        "desc":  "珍珠奶茶店營運管理與飲品調製模擬",
+        "url":  "https://cas617.github.io/tea/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "MRT Network Tycoon",
+        "desc":  "捷運路網營運與交通規劃模擬",
+        "url":  "https://cas617.github.io/metro/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+    },
+    {
+        "name":  "Ledgify",
+        "desc":  "精準智慧記帳與財務追蹤，輕鬆掌管日常收支",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/ledgify.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Infinite",
+        "desc":  "無限可能的探索與互動體驗",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/infinite.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Game Hub",
+        "desc":  "多功能遊戲入口中心，集中管理各類互動體驗",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/game_hub.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Element Mix",
+        "desc":  "元素融合與組合探索中心，打造多樣化互動內容",
+        "url":  "https://chienan0617.github.io/element_mix_web/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/element_mix.webp"
+    },
+    {
+        "name":  "Infinite Music",
+        "desc":  "無限循環的音樂體驗與創作探索",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/infinite_music.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Quick Lingual 快速翻譯",
+        "desc":  "極速翻譯體驗，流暢連結全球語言脈絡",
+        "url":  "https://chienan0617.github.io/quick_lingual_web/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/quick_lingual.webp"
+    },
+    {
+        "name":  "Trace 日記追蹤",
+        "desc":  "捕捉時光流轉，細膩描繪每一刻的生活脈絡",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/trace.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "計算機",
+        "desc":  "一個簡易的計算機",
+        "url":  "https://chienan0617.github.io/calculator_web",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/calculator.webp",
+        "tagColor":  "#DE122D"
+    },
+    {
+        "name":  "Minesweeper 踩地雷",
+        "desc":  "極簡邏輯益智遊戲，挑戰數位推理極限",
+        "url":  "https://chienan0617.github.io/minesweeper_web/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/minesweeper.webp"
+    },
+    {
+        "name":  "AI 單字搜尋",
+        "desc":  "智能語意學習，高效掌握核心詞彙",
+        "url":  "https://cas617.github.io/v/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/v.webp",
+        "tag":  null
+    },
+    {
+        "name":  "Weather",
+        "desc":  "即時氣象觀測，掌握全球天氣動態",
+        "url":  "https://cas617.github.io/w/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/w.webp",
+        "tag":  "經典版",
+        "tagColor":  "#94a3b8"
+    },
+    {
+        "name":  "Easy Weather",
+        "desc":  "純淨氣象體驗，直覺化的天氣預報",
+        "url":  "https://chienan0617.github.io/easy_weather",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/w2.webp"
+    },
+    {
+        "name":  "Fast Note",
+        "desc":  "靈感瞬時紀錄，極致輕快的筆記體驗",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/fastnote.webp",
+        "url":  null,
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Formify",
+        "desc":  "智慧型表單建構器，簡化數據收集流程",
+        "url":  "https://chienan0617.github.io/formify_web",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/formify.webp"
+    },
+    {
+        "name":  "AI Lab",
+        "desc":  "跨領域 AI 服務整合中心，探索智能邊界",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/ai_lab.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Daily Spend",
+        "desc":  "直覺化收支管理，精準掌控每日財務流向",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/daily_spend.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Daily Keep",
+        "desc":  "極簡生活便條，隨手封存重要資訊",
+        "url":  null,
+        "logo":  "https://chienan0617.github.io/layout/common/logos/daily_keep.webp",
+        "tag":  "未公開",
+        "tagColor":  "#64748B"
+    },
+    {
+        "name":  "Todo Note 待辦筆記",
+        "desc":  "深度任務管理，重塑你的生產力工作流",
+        "url":  "https://cas617.github.io/n/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/n.webp",
+        "tag":  null
+    },
+    {
+        "name":  "Todo List 待辦清單",
+        "desc":  "輕量化日程管理，保持生活條理分明",
+        "url":  "https://cas617.github.io/t/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/t.webp",
+        "tag":  null
+    },
+    {
+        "name":  "Block 方塊消消",
+        "desc":  "極簡幾何美學，沉浸式的消去益智挑戰",
+        "url":  "https://cas617.github.io/b/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/b.webp",
+        "tag":  null
+    },
+    {
+        "name":  "Sugar 阿堂瑞萬哥",
+        "desc":  "專屬互動娛樂，探索有趣的個人化體驗",
+        "url":  "https://cas617.github.io/sugar/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/s.webp",
+        "tag":  null
+    },
+    {
+        "name":  "Chat AI 智慧對話",
+        "desc":  "搭載先進語言模型，你的全天候智能夥伴",
+        "url":  "https://cas617.github.io/chat/",
+        "logo":  "https://chienan0617.github.io/layout/common/logos/chat.webp",
+        "tag":  null
+    }
 ]
