@@ -6,6 +6,14 @@
     "logo": "https://chienan0617.github.io/layout/common/logos/infinite_mix.webp"
   },
   {
+    "name": "Snap",
+    "desc": "智慧配色、毛玻璃排版、濾鏡調色與質感浮水印匯出",
+    "url": "https://cas617.github.io/snap/",
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
+    "tag": "開發中",
+    "tagColor": "#3B82F6"
+  },
+  {
     "name": "Pocket Golf",
     "desc": "輕巧掌上高爾夫推桿與關卡挑戰",
     "url": "https://cas617.github.io/golf/",
@@ -16,6 +24,46 @@
     "desc": "沉浸式幾何方塊消除與益智挑戰",
     "url": "https://cas617.github.io/block/",
     "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
+  },
+  {
+    "name": "Backrooms",
+    "desc": "第一人稱連續空間探索遊戲，程序化無限延伸建築與走廊",
+    "url": null,
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
+    "tag": "開發中",
+    "tagColor": "#3B82F6"
+  },
+  {
+    "name": "Kuro",
+    "desc": "Local-First 黑白極簡個人記帳應用程式",
+    "url": "https://cas617.github.io/kuro/",
+    "logo": "https://chienan0617.github.io/layout/common/logos/kuro.svg",
+    "tag": "開發中",
+    "tagColor": "#3B82F6"
+  },
+  {
+    "name": "Voc",
+    "desc": "死神單字工作台，高效詞彙記憶與測驗工具",
+    "url": "https://cas617.github.io/voc/",
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
+    "tag": "開發中",
+    "tagColor": "#3B82F6"
+  },
+  {
+    "name": "Drink",
+    "desc": "拾茶所 SHI CHA SUO，3D 第一人稱台灣手搖飲料店模擬器",
+    "url": "https://cas617.github.io/tea/",
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
+    "tag": "開發中",
+    "tagColor": "#3B82F6"
+  },
+  {
+    "name": "Mountain Road",
+    "desc": "雲嶺 3275 — 台灣三千公尺高山公路 3D 駕駛模擬",
+    "url": "https://cas617.github.io/mountain/",
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
+    "tag": "開發中",
+    "tagColor": "#3B82F6"
   },
   {
     "name": "Notezen",
