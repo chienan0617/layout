@@ -7,11 +7,11 @@
   },
   {
     "name": "Snap",
-    "desc": "智慧配色、毛玻璃排版、濾鏡調色與質感浮水印匯出",
+    "desc": "極致流暢的照片編輯工作台，具備超強大精準 AI 去背與修圖調色功能",
     "url": "https://cas617.github.io/snap/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
-    "tag": "開發中",
-    "tagColor": "#3B82F6"
+    "logo": "https://chienan0617.github.io/layout/common/logos/snap.webp",
+    "tag": "夯爆了!",
+    "tagColor": "#F97316"
   },
   {
     "name": "Pocket Golf",
@@ -29,41 +29,31 @@
     "name": "Backrooms",
     "desc": "第一人稱連續空間探索遊戲，程序化無限延伸建築與走廊",
     "url": null,
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
-    "tag": "開發中",
-    "tagColor": "#3B82F6"
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
   },
   {
     "name": "Kuro",
     "desc": "Local-First 黑白極簡個人記帳應用程式",
     "url": "https://cas617.github.io/kuro/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/kuro.svg",
-    "tag": "開發中",
-    "tagColor": "#3B82F6"
+    "logo": "https://chienan0617.github.io/layout/common/logos/kuro.svg"
   },
   {
     "name": "Voc",
     "desc": "死神單字工作台，高效詞彙記憶與測驗工具",
     "url": "https://cas617.github.io/voc/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
-    "tag": "開發中",
-    "tagColor": "#3B82F6"
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
   },
   {
     "name": "Drink",
     "desc": "拾茶所 SHI CHA SUO，3D 第一人稱台灣手搖飲料店模擬器",
     "url": "https://cas617.github.io/tea/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
-    "tag": "開發中",
-    "tagColor": "#3B82F6"
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
   },
   {
     "name": "Mountain Road",
     "desc": "雲嶺 3275 — 台灣三千公尺高山公路 3D 駕駛模擬",
     "url": "https://cas617.github.io/mountain/",
-    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg",
-    "tag": "開發中",
-    "tagColor": "#3B82F6"
+    "logo": "https://chienan0617.github.io/layout/common/logos/CA_logo.svg"
   },
   {
     "name": "Notezen",
